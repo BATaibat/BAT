@@ -1,8 +1,8 @@
-# BAT
+# 🦇 BAT 
 
 BAT (Blockchain Aggregated Trading) is a multi-chain trading infrastructure built for on-chain liquidity, focusing on high-frequency trading and strategic funds, providing high-performance and controllable on-chain execution paths.
 
-## Technology Stack
+## 💻 Technology Stack 
  
 - **Smart Contracts**: olidity (ERC20, PoLW, Strategy Vaults, Asset Issuance)  
 - **Execution & Matching**: Rust + Node.js for high-performance asynchronous order matching  
@@ -11,14 +11,14 @@ BAT (Blockchain Aggregated Trading) is a multi-chain trading infrastructure buil
 - **AI/Strategy Layer**: Python + PyTorch/TensorFlow for AIBat intelligent trading engine
 - **Front-end**: React + TypeScript + TailwindCSS
 
-## Supported Networks
+## 🛰️ Supported Networks 
 
 - **Ethereum L1 & L2s** (Arbitrum, Optimism)
 - **Polygon, Base, Linea**
 - **Cross-chain modular Rollups**: Celestia Stack, OP Stack, Polygon CDK
 - **Future integration with other heterogeneous chains**
 
-## Key Features
+## 🔑 Key Features 
 
 **1. Cross-Chain Execution**
    - Asynchronous message-driven communication
@@ -62,7 +62,7 @@ BAT (Blockchain Aggregated Trading) is a multi-chain trading infrastructure buil
    - **Dynamic scoring formula**: L(u), D(u), I(u) weighted by α, β, γ
    - Encourages long-term capital contribution and active system participation
 
-## Upcoming / Planned Features
+## 💡 Upcoming / Planned Features
 
 - US stock synthetic derivatives market (perpetual & basket contracts)
 - Strategy issuance platform & executor template marketplace
